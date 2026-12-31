@@ -10,6 +10,6 @@ Second-year Informatics Engineering Student, interested in programming and algor
 ## 🛠️ Skills
 
 ![Skills](https://skillicons.dev/icons?i=java,git,github)
-
+![Streak](https://streak-stats.demolab.com?user=talaandura&theme=dark)
 
 

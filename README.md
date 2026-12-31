@@ -4,7 +4,7 @@
 Second-year Informatics Engineering student, interested in programming and algorithms.
 
 - 🌱 Currently learning: Algorithms, Java, Data Structure
-- 📫 Reach me: Email(mailto:anduratala@gmail.com)
+- 📫 Reach me: [Email](mailto:anduratala@gmail.com)
 - 📷 Personal Interests: Passionate about photography and capturing meaningful moments.
 
 ## 🛠️ Skills
